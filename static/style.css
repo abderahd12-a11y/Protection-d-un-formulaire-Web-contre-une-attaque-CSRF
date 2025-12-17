@@ -1,0 +1,71 @@
+/* === Apparence générale === */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f6fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Zone principale de type “dashboard” === */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* === Carte centrale === */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 400px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* === Titres === */
+h2 {
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+/* === Champs de formulaire === */
+input[type="text"] {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 20px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #5c9ded;
+  outline: none;
+}
+
+/* === Bouton principal === */
+input[type="submit"] {
+  background: #5c9ded;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: #498cd3;
+}

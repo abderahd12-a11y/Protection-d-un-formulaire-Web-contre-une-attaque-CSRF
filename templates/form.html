@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard sécurisé</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h2>🛡️ Formulaire sécurisé contre CSRF</h2>
+
+      <form action="/submit" method="post">
+        <input type="text" name="message" placeholder="Votre message ici..." required>
+
+        <!-- Jeton CSRF caché -->
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+        <input type="submit" value="Envoyer">
+      </form>
+    </div>
+  </div>
+</body>
+</html>
